@@ -1,8 +1,8 @@
 # Claude skills for running a business with AI agents
 
-**25 agent skills from a small agency that runs 20+ Claude Code sessions in parallel, every day, for real clients.**
+**30 agent skills from a small agency that runs 20+ Claude Code sessions in parallel, every day, for real clients.**
 
-Each skill fixes a problem that kept happening in that setup: the agent said "done" without checking, sent a wrong price to a client, paused more than it was asked to, got stuck mid-task overnight, burned the plan on the expensive model, or redid the same work three times. Each one comes from real repeated failures in that setup, and each skill's own repo shows what changes with it and without it.
+Each skill fixes a problem that kept happening in that setup: the agent said "done" without checking, sent a wrong price to a client, paused more than it was asked to, got stuck mid-task overnight, burned the plan on the expensive model, or redid the same work three times. Each one comes from real repeated failures in that setup. Most skills' own repos show what changes with the skill and without it; the newest ones say plainly when no test has been run yet.
 
 Mostly plain instructions (`SKILL.md`). Three include short Python scripts you can read first: `hora-exacta` (reads the computer clock and asks one public IP-location service, ipwho.is, for the city and time zone, cached for 6 hours), `skill-harvest` and `session-watchdog` (local files only, no network). They work in Claude Code and in any agent that reads `SKILL.md` skills.
 
@@ -35,6 +35,8 @@ Or copy any folder from `skills/` into `~/.claude/skills/`.
 | [source-every-fact](skills/source-every-fact) | every price, phone and name on a post traced to its source, nothing added |
 | [published-vs-planned](skills/published-vs-planned) | says "published" only for what it saw live, Facebook and Instagram checked apart |
 | [only-what-was-asked](skills/only-what-was-asked) | "pause only Google Ads" pauses only Google Ads, and proves the rest did not move |
+| [change-without-breaking](skills/change-without-breaking) | fixes the one thing asked and proves everything that worked still works: checkpoint, look-alike tests, before/after diff |
+| [build-on-what-worked](skills/build-on-what-worked) | starts from the piece that already worked, matches every point it had, beats it on one, shows the side-by-side |
 
 ## Run many sessions without chaos
 
@@ -45,12 +47,14 @@ Or copy any folder from `skills/` into `~/.claude/skills/`.
 | [in-the-loop](skills/in-the-loop) | a live board so parallel sessions know what the others changed |
 | [skill-harvest](skills/skill-harvest) | reads all your sessions and finds the skills you are missing or forgot to load |
 | [hora-exacta](skills/hora-exacta) | real date and time in every message, so nothing lands on the wrong day |
+| [pimp-my-claude](skills/pimp-my-claude) | every session loads only the plugins and connectors some work uses, removed one at a time on your yes, without the pre-checked connector trap |
 
 ## Work with the owner, not around them
 
 | Skill | What it fixes |
 |---|---|
 | [hands-on](skills/hands-on) | the agent does what it can and only asks you for codes, keys and payments |
+| [do-it-now](skills/do-it-now) | an order starts in the same turn, no "noted for Monday" |
 | [no-obvious-questions](skills/no-obvious-questions) | the agent stops asking what it already knows or can look up; real questions go out once, with its recommendation |
 | [captcha-handoff](skills/captcha-handoff) | you click "I'm not a robot" and the agent carries on by itself, no "done" message; it never takes over your tab |
 | [report-now](skills/report-now) | a status report checked live right now, never an old one |
@@ -64,15 +68,16 @@ Or copy any folder from `skills/` into `~/.claude/skills/`.
 | [whatsapp-closer](skills/whatsapp-closer) | evidence-ranked rules for a WhatsApp sales assistant that closes |
 | [whatsapp-number-onboarding](skills/whatsapp-number-onboarding) | connect a number to the WhatsApp Cloud API in the safe order |
 | [small-budget-ads](skills/small-budget-ads) | Meta Ads rules for 1-5 USD a day ad sets |
+| [google-ads-one-change](skills/google-ads-one-change) | a small Search campaign turned expensive: check tracking first, then one change on your yes, measured before the next |
 | [proposal-pdf](skills/proposal-pdf) | short PDF proposals with every price checked against its source |
 | [music-by-niche](skills/music-by-niche) | music that matches the client's business, never repeated for a client or across clients in 3 weeks |
 | [reel-effects-hyperframes](skills/reel-effects-hyperframes) | ~80 trending reel effects mapped to real HyperFrames blocks (or an honest "by hand"), Meta ad rules, 8-block script |
 
-Each skill also has its own repo with a longer README, a with/without example and its test score: `github.com/RabbitDesigns22/<skill-name>`.
+Each skill also has its own repo with a longer README and, for most of them, a with/without example: `github.com/RabbitDesigns22/<skill-name>`.
 
 ## Español
 
-25 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. Cada repo muestra qué cambia con la skill y sin ella.
+30 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. La mayoría de los repos muestra qué cambia con la skill y sin ella.
 
 Instalar todas: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/07ab3e561f4cf8ccb828d12951c87f56d9a41636`
 
