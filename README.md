@@ -11,7 +11,7 @@ Mostly plain instructions (`SKILL.md`). Three include short Python scripts you c
 All of them, with the [skills CLI](https://skills.sh) (it asks which ones you want):
 
 ```bash
-npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/50d39a5604acd5f2d3f9271f5cdd66249a8fbd98
+npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/57108fffde16580b96a7cccee5d51321bd096808
 ```
 
 As a Claude Code plugin:
@@ -79,7 +79,7 @@ Each skill also has its own repo with a longer README and, for most of them, a w
 
 30 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. La mayoría de los repos muestra qué cambia con la skill y sin ella.
 
-Instalar todas: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/50d39a5604acd5f2d3f9271f5cdd66249a8fbd98`
+Instalar todas: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/57108fffde16580b96a7cccee5d51321bd096808`
 
 If one of them saved you a redo, a star here helps other people find them.
 
