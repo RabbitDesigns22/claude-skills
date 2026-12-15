@@ -1,10 +1,10 @@
 # Claude skills for running a business with AI agents
 
-**30 agent skills from a small agency that runs 20+ Claude Code sessions in parallel, every day, for real clients.**
+**31 agent skills from a small agency that runs 20+ Claude Code sessions in parallel, every day, for real clients.**
 
 Each skill fixes a problem that kept happening in that setup: the agent said "done" without checking, sent a wrong price to a client, paused more than it was asked to, got stuck mid-task overnight, burned the plan on the expensive model, or redid the same work three times. Each one comes from real repeated failures in that setup. Most skills' own repos show what changes with the skill and without it; the newest ones say plainly when no test has been run yet.
 
-Mostly plain instructions (`SKILL.md`). Three include short Python scripts you can read first: `hora-exacta` (reads the computer clock and asks one public IP-location service, ipwho.is, for the city and time zone, cached for 6 hours), `skill-harvest` and `session-watchdog` (local files only, no network). They work in Claude Code and in any agent that reads `SKILL.md` skills.
+Mostly plain instructions (`SKILL.md`). Four include short Python scripts you can read first: `hora-exacta` (reads the computer clock and asks one public IP-location service, ipwho.is, for the city and time zone, cached for 6 hours), `skill-harvest`, `session-watchdog` and `browser-file-upload` (local files only, no network). They work in Claude Code and in any agent that reads `SKILL.md` skills.
 
 ## Install
 
@@ -57,6 +57,7 @@ Or copy any folder from `skills/` into `~/.claude/skills/`.
 | [do-it-now](skills/do-it-now) | an order starts in the same turn, no "noted for Monday" |
 | [no-obvious-questions](skills/no-obvious-questions) | the agent stops asking what it already knows or can look up; real questions go out once, with its recommendation |
 | [captcha-handoff](skills/captcha-handoff) | you click "I'm not a robot" and the agent carries on by itself, no "done" message; it never takes over your tab |
+| [browser-file-upload](skills/browser-file-upload) | the agent uploads local files into a page itself (input or drop zone), checked by SHA-256, instead of asking you to |
 | [report-now](skills/report-now) | a status report checked live right now, never an old one |
 | [sort-me-out](skills/sort-me-out) | one ordered list of what is urgent, waiting and forgotten |
 | [easy-for-them](skills/easy-for-them) | steps people actually follow: direct link, one action per line |
@@ -77,7 +78,7 @@ Each skill also has its own repo with a longer README and, for most of them, a w
 
 ## Español
 
-30 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. La mayoría de los repos muestra qué cambia con la skill y sin ella.
+31 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. La mayoría de los repos muestra qué cambia con la skill y sin ella.
 
 Instalar todas: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/57108fffde16580b96a7cccee5d51321bd096808`
 
