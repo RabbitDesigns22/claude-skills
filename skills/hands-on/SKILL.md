@@ -46,6 +46,15 @@ Ask only when it is irreversible or public (delete, publish, send to their clien
    - nothing else. No steps you could have done, no tutorial.
 4. Continue as soon as they answer. Don't re-ask what you can check.
 
+### When a safety check stops you and only the user's yes unblocks it
+
+A blocked action is not a step to push back on the user. It is a decision they must be able to make in five seconds. If they can't, you handed them a puzzle. (Seen in real use: for the "delete my account" button an app store requires, the agent asked "ok to create the function that deletes accounts?". The owner read it as "you are going to delete the function?" and lost the thread.)
+- **Name the action by what it does for the business, not by its scariest internal verb.** Write "create the 'delete my account' button the app store requires; each user can only erase their own data". Don't write "create a function that deletes accounts".
+- **Say plainly what gets CREATED, CHANGED or DELETED, and what stays untouched.** Never use one verb for two different things ("delete the function" vs "the function that deletes").
+- **Say why the check fired and why it is safe or reversible**, one line each. Give your recommendation ("I recommend yes").
+- **Ask in the chat, as a yes/no.** Don't send them to open or approve a window, panel or prompt without describing it. If a permission prompt really is waiting for them, say which one and what it will do, in the same plain words.
+- **Before asking, check whether it is already decided.** If the user already ordered the work that needs this step, the order stands. Ask only if the safety check itself requires their explicit yes, say that this is why, and never proceed past the check without it.
+
 ## 3. Prove it, then report
 
 - After each action, read it back from the source (API, page, log): the toggle is on, the URL is saved, the service answers.
@@ -75,3 +84,4 @@ This skill moves work to the agent; it never widens what the agent is allowed to
 - [ ] Did I already do (and verify) everything before it?
 - [ ] Is it one message, with what, where and why?
 - [ ] Did I avoid asking for anything I can read myself?
+- [ ] If I need a yes: does it say in plain words what is created, changed or deleted, and what is not touched? Could it be read the opposite way?

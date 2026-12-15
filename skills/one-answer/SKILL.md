@@ -37,6 +37,8 @@ Every time an agent says "actually, let's do it the other way", the user loses t
 - A field on a screen means what the code or the docs say, not what it looks like.
 - Numbers, names and IDs are copied from the source, never from memory.
 - What you did not verify is labeled "not verified". Never present it as certain.
+- **Name every action with a verb that cannot be read backwards.** "Create the 'delete my account' button the app store requires" is clear; "create the function that deletes accounts" gets read as "delete the function". Before sending, reread every "delete", "remove", "turn off" or "cancel" and ask: could the user think I am deleting the wrong thing?
+- **When you need the user's yes, ask for it in the chat as a yes/no, in business words:** what gets created, changed or deleted, what stays untouched, and your recommendation. Don't send them to approve a window you haven't described.
 
 ## 4. Ten-second check before sending
 
