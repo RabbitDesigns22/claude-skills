@@ -101,7 +101,7 @@ For each confirmed forgotten skill, use the message template in [references/hand
 ### 10. Catalog and schedule
 - Append each run to `CATALOG.md` in the work folder: date, sessions read, candidates, verdicts, what was built, what was handed off, what was published.
 - Offer the user a schedule for the next run; create it only on their ok.
-- Next run is **incremental**: only sessions modified since the last run (`--days` set from the catalog's last date). With no new human messages, stop after step 2 and write one line. That keeps a weekly schedule cheap.
+- Next run is **incremental**: only sessions modified since the last run (`--days` set from the catalog's last date, plus `--recent-only` so a session that is still open does not bring back its old messages). With no new human messages, stop after step 2 and write one line. That keeps a weekly schedule cheap.
 
 ## Rules
 - Never claim a skill is new without step 5 written down. The market moves weekly.

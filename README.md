@@ -1,10 +1,10 @@
 # Claude skills for running a business with AI agents
 
-**31 agent skills from a small agency that runs 20+ Claude Code sessions in parallel, every day, for real clients.**
+**32 agent skills from a small agency that runs 20+ Claude Code sessions in parallel, every day, for real clients.**
 
 Each skill fixes a problem that kept happening in that setup: the agent said "done" without checking, sent a wrong price to a client, paused more than it was asked to, got stuck mid-task overnight, burned the plan on the expensive model, or redid the same work three times. Each one comes from real repeated failures in that setup. Most skills' own repos show what changes with the skill and without it; the newest ones say plainly when no test has been run yet.
 
-Mostly plain instructions (`SKILL.md`). Four include short Python scripts you can read first: `hora-exacta` (reads the computer clock and asks one public IP-location service, ipwho.is, for the city and time zone, cached for 6 hours), `skill-harvest`, `session-watchdog` and `browser-file-upload` (local files only, no network). They work in Claude Code and in any agent that reads `SKILL.md` skills.
+Mostly plain instructions (`SKILL.md`). Five include short Python scripts you can read first: `hora-exacta` (reads the computer clock and asks one public IP-location service, ipwho.is, for the city and time zone, cached for 6 hours), `skill-harvest`, `session-watchdog`, `browser-file-upload` and `heavy-job-turns` (local files only, no network; the last one runs the command you give it). They work in Claude Code and in any agent that reads `SKILL.md` skills.
 
 ## Install
 
@@ -44,6 +44,7 @@ Or copy any folder from `skills/` into `~/.claude/skills/`.
 |---|---|
 | [model-per-chat](skills/model-per-chat) | the right model for each chat: cheap base, climbs to the top model only for the hard or irreversible step |
 | [session-watchdog](skills/session-watchdog) | finds the sessions that got stuck mid-task and wakes them on your yes |
+| [heavy-job-turns](skills/heavy-job-turns) | many sessions on one computer take turns on renders, builds and full test suites, with a real line that survives crashes |
 | [in-the-loop](skills/in-the-loop) | a live board so parallel sessions know what the others changed |
 | [skill-harvest](skills/skill-harvest) | reads all your sessions and finds the skills you are missing or forgot to load |
 | [hora-exacta](skills/hora-exacta) | real date and time in every message, so nothing lands on the wrong day |
@@ -78,7 +79,7 @@ Each skill also has its own repo with a longer README and, for most of them, a w
 
 ## Español
 
-31 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. La mayoría de los repos muestra qué cambia con la skill y sin ella.
+32 skills para agentes de IA, sacadas de una agencia chica que trabaja todos los días con más de 20 sesiones de Claude Code en paralelo y clientes reales. Cada una arregla un problema que se repetía: decir "listo" sin comprobar, mandar un precio mal, apagar más de lo pedido, quedarse pegado de noche, gastar el plan en el modelo caro. La mayoría de los repos muestra qué cambia con la skill y sin ella.
 
 Instalar todas: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/b809517b18b40b8517c0dd92cf285043d41cfad0`
 
