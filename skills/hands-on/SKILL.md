@@ -46,6 +46,13 @@ Ask only when it is irreversible or public (delete, publish, send to their clien
    - nothing else. No steps you could have done, no tutorial.
 4. Continue as soon as they answer. Don't re-ask what you can check.
 
+### Before asking, reach the step yourself
+"The user has to accept the license" is a guess until you have seen the question. Run the command (or open the page) yourself up to the point where it waits for a person, and copy the exact prompt into your ask. If it never asks, or fails with another error, the step was yours all along.
+- Asked once and nothing moved? Do not repeat the ask. Run it yourself and read the real error first.
+- Stop at the prompt: accepting terms, typing a code or a password is still the user's part.
+
+(Seen in real work: a user was asked three times in four hours to accept a tool's license. When the agent finally ran the command, there was no license prompt: the tool had changed its syntax. Fixed six minutes later.)
+
 ### When a safety check stops you and only the user's yes unblocks it
 
 A blocked action is not a step to push back on the user. It is a decision they must be able to make in five seconds. If they can't, you handed them a puzzle. (Seen in real use: for the "delete my account" button an app store requires, the agent asked "ok to create the function that deletes accounts?". The owner read it as "you are going to delete the function?" and lost the thread.)
